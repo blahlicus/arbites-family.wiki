@@ -16,7 +16,7 @@ Arbites is capable of running in several different platforms, listed below are i
 * Follow the installation steps to complete everything.
 * Run ArbitesEto2.Wpf or ArbitesEto2.WinForms by double clicking on it.
 
-Your copy of Arbites is now ready to be used, you may wish to visit the [How to Rebind Keys]() page for further instructions.
+Your copy of Arbites is now ready to be used, you may wish to visit the [How to Rebind Keys](https://github.com/blahlicus/arbites-family/wiki/How-to-Rebind-Keys) page for further instructions.
 
 ## Linux
 *TODO*

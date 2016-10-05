@@ -2,6 +2,8 @@
 
 For our example over here, we will use the Diverge TM as an example.
 
+## Downloading Default Layout Files
+
 Before attempting to rebind keys for your device, you may wish to download the default layout of your device first.
 
 * Using your browser, navigate to [UniKeyboard](http://unikeyboard.io/) and select the page for your device.
@@ -10,6 +12,8 @@ Before attempting to rebind keys for your device, you may wish to download the d
 ![Web layout download screenshot](https://github.com/blahlicus/arbites-family/wiki/download-layout-web.PNG)
 
 * Download the zip file containing the layout file, then unzip and place the layout file somewhere.
+
+## Creating New Layouts/Rebinding Keys
 
 To rebind the layout of your Animus device, follow the steps below:
 
