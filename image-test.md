@@ -1,1 +1,1 @@
-![test image]("img.png")
+![test image]("/img.png")
