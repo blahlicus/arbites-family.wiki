@@ -31,7 +31,7 @@ To create a new macro, follow the steps below:
 
 * Macros run from left to right, the keys act like ordinary keys as if you are editing them on a virtual keyboard, so to change one of the keys, simply click on the key and press a key on your physical keyboard or utilise the key menu like you would with the virtual keyboard.
 
-![Arbites Screenshot](https://github.com/blahlicus/arbites-family/wiki/arbites-macro-edit-2.PNG)
+![Arbites Screenshot](https://github.com/blahlicus/arbites-family/wiki/arbites-macro-edit-3.PNG)
 
 * Once you are done adding keys to the macro, you may press "Save."
 
