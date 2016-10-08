@@ -1,5 +1,11 @@
 Arbites is capable of running in several different platforms, listed below are instructions to getting started on each platform.
 
+### Contents:
+
+* [Windows](#windows)
+* [Mac](#os-x)
+* [Linux](#linux-portable-version)
+
 ## Windows
 
 * Download Arbites by visiting one of the links below.
@@ -42,7 +48,7 @@ Your copy of Arbites is now ready to be used, you may wish to visit the [How to 
 Your copy of Arbites is now ready to be used, you may wish to visit the [How to Rebind Keys](https://github.com/blahlicus/arbites-family/wiki/How-to-Rebind-Keys) page for further instructions.
 
 
-## Linux (Portable version)
+## Linux Portable Version
 
 * First, install `mono-complete` with your package manager, in this example we will use `apt`.
 
@@ -63,6 +69,6 @@ sudo chmod +x start.sh
 
 Your copy of Arbites is now ready to be used, you may wish to visit the [How to Rebind Keys](https://github.com/blahlicus/arbites-family/wiki/How-to-Rebind-Keys) page for further instructions.
 
-## Linux (Package Manager)
+## Linux Package Manager
 
 *TODO*
