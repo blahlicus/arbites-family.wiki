@@ -25,32 +25,24 @@ To create a new tap dance key, follow the steps below:
 
 ![Arbites Screenshot](https://github.com/blahlicus/arbites-family/wiki/arbites-select-tapdance.PNG)
 
-* A new window should now pop up, in this example, we will create a tap dance key that outputs 1 with i keypress, 2 with 2 keypresses, and 3 with 3 keypresses, so we will press the "Add Key" button 3 times, after pressing the button 5 times, resize the window appropriately.
+* A new window should now pop up, in this example, we will create a tap dance key that outputs 1 with i keypress, 2 with 2 keypresses, and 3 with 3 keypresses, so we will press the "Add Key" button 3 times, after pressing the button 3 times, resize the window appropriately.
 
 ![Arbites Screenshot](https://github.com/blahlicus/arbites-family/wiki/arbites-tapdance-edit.PNG)
 
-* Macros run from left to right, the keys act like ordinary keys as if you are editing them on a virtual keyboard, so to change one of the keys, simply click on the key and press a key on your physical keyboard or utilise the key menu like you would with the virtual keyboard.
+* Tap dance keys run from left to right and works via a timeout mechanic, if you press the `tapdance0` key once during a short duration, then the leftmost key will be outputted, if you press the 'tapdance0' key twice during a short duration, then the second key from the left will be outputted, to change the keys in the UI, click on the key and press a key on your physical keyboard or utilise the key menu like you would with the virtual keyboard.
 
-![Arbites Screenshot](https://github.com/blahlicus/arbites-family/wiki/arbites-macro-edit-3.PNG)
+![Arbites Screenshot](https://github.com/blahlicus/arbites-family/wiki/arbites-tapdance-input.PNG)
 
-* Once you are done adding keys to the macro, you may press "Save."
+* The above example will output "1" if the `tapdance0` key is pressed once, "2" if the `tapdance0` key is pressed twice, and "3" if the `tapdance0` key is pressed thrice.
 
-* Now we may wish to save our layout (which includes the macro) by pressing "Save Layout," Afterwards, we could upload the layout by selecting the appropriate port number and pressing "Apply."
+* Pressing and holding work, so you could press the `tapdance0` key twice, then hold the key down to press and hold the "2" key,etc.
 
-### In-depth macro creation
+* You could also change the timeout period of the tapdance keys individually by selecting the timeout period from the bottom right corner.
 
-This section contains some tips on advanced macro creation.
+![Arbites Screenshot](https://github.com/blahlicus/arbites-family/wiki/arbites-tapdance-timeout.PNG)
 
-* The macro system in animus separates "key downs" from "key ups," and performs a "release all keys" action at the end of the macro, to toggle between a "key down" and "key up" mode, simply press the button on the lower right corner of the macro button. (see screenshot below)
+* Once you are done adding keys to the tap dance key, you may press "Save."
 
-![Arbites Screenshot](https://github.com/blahlicus/arbites-family/wiki/arbites-macro-state.PNG)
+![Arbites Screenshot](https://github.com/blahlicus/arbites-family/wiki/arbites-tapdance-save.PNG)
 
-* Whilst animus macros could contain 8 keys per macro, it could not perform 8 keypresses simultaneously whilst running in 6KRO mode, to utilise 8 keys, animus must be running in NKRO mode.
-* Animus macros are capable of pressing other macro keys, this means you could link multiple macros together like screenshotted below: (the example below will output "1234567890")
-
-
-![Arbites Screenshot](https://github.com/blahlicus/arbites-family/wiki/arbites-macro-link.PNG)
-![Arbites Screenshot](https://github.com/blahlicus/arbites-family/wiki/arbites-macro-link-2.PNG)
-
-
-* **Whilst animus macros could link to other macros, do watch out on the dangers of the macro loop, if for example `macro0` ends with `macro1` and `macro1` ends with `macro0`, then it will cause your device to keep loop typing non-stop, making it virtually impossible to reset the device without major pains.**
+* Now we may wish to save our layout (which includes the tapdance data) by pressing "Save Layout," Afterwards, we could upload the layout by selecting the appropriate port number and pressing "Apply."
