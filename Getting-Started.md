@@ -57,7 +57,7 @@ sudo apt-get update
 sudo apt-get install mono-complete
 ```
 
-* Now, we are ready to run Arbites, first [download Arbites portable edition](unikeyboard.io/arbites/build/gtk2-portable/).
+* Now, we are ready to run Arbites, first [download Arbites portable edition](http://unikeyboard.io/arbites/build/gtk2-portable/).
 * Unzip the downloaded archive file somewhere, then open a terminal in the `arbites` directory. (the directory with the Arbites exe files and `start.sh`)
 * Run the following to give executable permission to `start.sh`.
 
