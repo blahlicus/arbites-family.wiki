@@ -42,6 +42,7 @@ Your copy of Arbites is now ready to be used, you may wish to visit the [How to 
 * Mono is now installed, now we could proceed to download Arbites [from here](http://unikeyboard.io/arbites/build/mac/), save the zip file on your desktop.
 * Unzip the zip file, then double click on the Arbites application to launch it.
 * Some installations may require that you symlink mono into your local bin. If the Arbites application failed to run in the previous step, run the following in terminal:
+
     ln -s /Library/Frameworks/Mono.framework/Commands/mono /usr/local/bin/mono
 
 
