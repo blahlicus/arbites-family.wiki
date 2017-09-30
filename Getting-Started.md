@@ -63,7 +63,7 @@ sudo apt-get install mono-complete
 
 * Now, we are ready to run Arbites, first [download Arbites portable edition](http://unikeyboard.io/arbites/build/gtk2-portable/).
 * Unzip the downloaded archive file somewhere, then open a terminal in the `arbites` directory. (the directory with the Arbites exe files)
-* You need to add your current user to the `dialout` user group to access the RS232 ports for key rebinding, otherwise, you will have to run the application in root every time you want to rebind your keys, do add your user to the dialout user group, do the following:
+* You need to add your current user to the `dialout` user group to access the RS232 ports for key rebinding, otherwise, you will have to run the application in root every time you want to rebind your keys, to add your user to the `dialout` user group, do the following:
 
 ```
 sudo adduser [your_user_name] dialout
