@@ -62,14 +62,25 @@ sudo apt-get install mono-complete
 ```
 
 * Now, we are ready to run Arbites, first [download Arbites portable edition](http://unikeyboard.io/arbites/build/gtk2-portable/).
-* Unzip the downloaded archive file somewhere, then open a terminal in the `arbites` directory. (the directory with the Arbites exe files and `start.sh`)
-* Run the following to give executable permission to `start.sh`.
+* Unzip the downloaded archive file somewhere, then open a terminal in the `arbites` directory. (the directory with the Arbites exe files)
+* You need to add your current user to the `dialout` user group to access the RS232 ports for key rebinding, otherwise, you will have to run the application in root every time you want to rebind your keys, do add your user to the dialout user group, do the following:
 
 ```
-sudo chmod +x start.sh
+sudo adduser [your_user_name] dialout
 ```
 
-* Double click or run `sh ./start.sh' to start Arbites.
+* Now you could run the following to start the application:
+
+```
+mono ArbitesEto2.Gtk2.exe
+```
+
+* Or you could run the following the start the application with elevated privileges if you did not add your user to the `dialout` user group:
+
+
+```
+sudo mono ArbitesEto2.Gtk2.exe
+```
 
 Your copy of Arbites is now ready to be used, you may wish to visit the [How to Rebind Keys](https://github.com/blahlicus/arbites-family/wiki/How-to-Rebind-Keys) page for further instructions.
 
