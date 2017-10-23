@@ -44,7 +44,7 @@ Your copy of Arbites is now ready to be used, you may wish to visit the [How to 
 * Some installations may require that you symlink mono into your local bin. If the Arbites application failed to run in the previous step, run the following in terminal:
 
 ```
-ln -s /Library/Frameworks/Mono.framework/Commands/mono /usr/local/bin/mono
+sudo ln -s /Library/Frameworks/Mono.framework/Commands/mono /usr/local/bin/mono
 ```
 
 ![mac 4 screenshot](https://github.com/blahlicus/arbites-family/wiki/mac-install-04.PNG)
