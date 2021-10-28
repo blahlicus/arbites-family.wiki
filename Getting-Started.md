@@ -39,7 +39,7 @@ Your copy of Arbites is now ready to be used, you may wish to visit the [How to 
 
 ![mac 3 screenshot](https://github.com/blahlicus/arbites-family/wiki/mac-install-03.PNG)
 
-* Mono is now installed, now we could proceed to download Arbites [from here](http://unikeyboard.io/arbites/build/mac/), save the zip file on your desktop.
+* Mono is now installed, now we could proceed to download Arbites [from here](https://github.com/blahlicus/arbites-family/releases/download/2-3-5/Arbites.Innova.2-3-5.Mac.zip), save the zip file on your desktop.
 * Unzip the zip file, then double click on the Arbites application to launch it.
 * Some installations may require that you symlink mono into your local bin. If the Arbites application failed to run in the previous step, run the following in terminal:
 
